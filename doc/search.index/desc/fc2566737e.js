@@ -1,0 +1,1 @@
+rd_("AoReturns the argument unchanged.BaCalls <code>U::from(self)</code>.ClTraits for the multiplication of vectors and matrices by \xe2\x80\xa6Akdiagonal matrix as MatrixOp")
