@@ -1,6 +1,6 @@
 # On Elementary Matrix Computations in Rust #
 
-*Version 1.1, Oct. 16, 2026*
+*Version 1.2, Dec. 9, 2026*
 
 I am a big fan of Rust. 
 However, like many others, I found that learning Rust 
@@ -74,7 +74,7 @@ fn dotproduct <T: Scalar> (a: &[T], b: &[T]) -> T {
 ```
 Or more compactly like this:
 ```ignore
-fn gendotproduct2 <T: Scalar> (a: &[T], b: &[T]) -> T {
+fn dotproduct <T: Scalar> (a: &[T], b: &[T]) -> T {
     assert_eq!(a.len(), b.len(), "mismatched lengths");
     a.iter().zip(b.iter()).fold( T::zero(), |sum, (pai, pbi)| sum + *pai * *pbi )
 }
